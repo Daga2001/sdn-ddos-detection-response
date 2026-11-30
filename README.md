@@ -1,6 +1,6 @@
 # SDN DDoS Detection and Response
 
-Undergraduate research by **Natan Gabriel Medina Corea**, supervised by **David Alberto Guzmán Ardila**, **Dr. Deisy Chaves Sanchez**, and **Dr. Maria Patricia Trujillo Uribe**.
+Undergraduate research by **Natan Gabriel Medina Corea**, supervised by **David Alberto Guzmán Ardila**, **Dr. Deisy Chaves Sánchez**, and **Dr. María Patricia Trujillo Uribe**.
 
 The project investigates the following question:
 
